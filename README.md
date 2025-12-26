@@ -124,9 +124,12 @@ orkeneo_task/
    ```
 
 3. **Create a .env file inside backend folder and add following variables:**
-   SQL_USER=YOUR_USER_FOR_SQL
+  
+     ```bash
+    SQL_USER=YOUR_USER_FOR_SQL
    SQL_PASS=YOUR_SQL_PASSWORD
    PORT=5000
+   ```
  
 
 4. **Configure database:**
